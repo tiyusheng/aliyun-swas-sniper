@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **24 元套餐已经下架。**
+
 # 阿里云香港轻量应用服务器购买脚本
 
 用 Python 调用阿里云 [CreateInstances](https://help.aliyun.com/zh/simple-application-server/developer-reference/api-swas-open-2020-06-01-createinstances/) 接口，购买中国香港地域的轻量应用服务器。适合提前选好套餐和镜像，在指定时间通过宝塔计划任务执行。
