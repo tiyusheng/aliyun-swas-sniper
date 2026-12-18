@@ -1,5 +1,9 @@
 > [!IMPORTANT]
-> **24 元套餐已经下架。**
+> **中国香港 24 元/月套餐已下架。**
+>
+> 根据[阿里云官方停售公告](https://help.aliyun.com/zh/simple-application-server/announcement-on-end-of-sale-of-some-sas-instance-types)，自 **2026 年 4 月 20 日**起，本项目默认使用的套餐（`swas.s2.c2m1s40b30t1.un`）已停止新购。已购实例可继续使用、续费和升级。
+>
+> 如需新购，请先用 `ListPlans` 查询在售套餐，核对价格后再修改 `sample.py` 中的 `plan_id`。
 
 # 阿里云香港轻量应用服务器购买脚本
 
